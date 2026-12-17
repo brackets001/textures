@@ -1,0 +1,2 @@
+# textures
+claude's plan 
